@@ -78,6 +78,19 @@ Jenkins is configured with the GitHub hook trigger for GITScm polling option.
 - Linux server administration.
 - Apache Web Server configuration.
 - Automated deployment on AWS EC2.
+## Project Screenshots
+
+### 1. Live Website on Apache
+![Live Website](screenshots/website-deployment.webp)
+
+### 2. Jenkins Pipeline Execution
+![Jenkins Pipeline](screenshots/pipeline-stages.webp)
+
+### 3. GitHub Webhook Integration
+![GitHub Webhook Log](screenshots/github-webhook-log.webp)
+
+### 4. Jenkins Build History
+![Jenkins Build History](screenshots/jenkins-build-history.webp)
 
 ## Author
 
