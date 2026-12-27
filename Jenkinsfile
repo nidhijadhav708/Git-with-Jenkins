@@ -27,8 +27,8 @@ pipeline {
                 echo 'Deploying website to Apache'
 
                 sh '''
-                    sudo cp index.html /var/www/html/
-                    sudo cp style.css /var/www/html/
+                   cp index.html /var/www/html/
+                   cp style.css /var/www/html/
                 '''
             }
         }
